@@ -5,13 +5,13 @@
 ***
 
 > > > This is to test the documentation
-| ```dart
+```dart
 void main() { 
   for (int i = 0; i < 5; i++) {
     print('hello ${i + 1}');
   }
 }
-``` | Output |
+```
 
 <details><summary>CLICK ME</summary>
 <p>
